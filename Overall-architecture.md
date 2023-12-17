@@ -1,0 +1,1 @@
+The overall architecture of the project will be as follow:
