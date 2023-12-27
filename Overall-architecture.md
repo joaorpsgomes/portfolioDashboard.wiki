@@ -7,7 +7,8 @@ The Main components are:
 * Portfolio: This is the main application
 * Logger: Library to print logs. Should log to the journal as well as to the standard output
 * Portfolio Updater: Library that manages all other updaters:
-* Item 2
-    * Subitem 2.1
-    * Subitem 2.2
-** sad
+    * Stock Updater: Library to update all stocks entries
+    * Crypto Updater: Library to update crypto entries
+    * CA Updater: Library to update all "Certificados de aforro" and "Certificados de tesouro"
+** databaseWrapper: Library to interact with a database(In this case MySQL)
+* Grafanna Server: Library that receives data from a grafana page
